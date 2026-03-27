@@ -215,10 +215,10 @@ const MobileRelevesPertes = () => {
           </View>
 
           <View className="space-y-4">
-            <Text className="text-gray-600 font-medium ml-1">Installation</Text>
             <MobileSelect
+              label="Installation"
               placeholder="Sélectionner installation"
-              items={installations.map(i => ({ label: i.libelleInstallation, value: i.id.toString() }))}
+              options={installations.map(i => ({ label: i.libelleInstallation, value: i.id.toString() }))}
               value={addInstallationId}
               onValueChange={setAddInstallationId}
             />
@@ -236,9 +236,10 @@ const MobileRelevesPertes = () => {
                <View className="flex-1">
                  <Text className="text-gray-600 font-medium mb-1">Type de perte</Text>
                  <MobileSelect
+                    label="Type de perte"
                     value={addTypePerte}
                     onValueChange={setAddTypePerte}
-                    items={[
+                    options={[
                         { label: 'Lavage', value: 'LAVAGE_RESERVOIR' },
                         { label: 'Casse', value: 'CASSE_CONDUITE' },
                     ]}
